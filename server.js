@@ -27,7 +27,7 @@ app.get('/', async (req, res) => {
 
 app.post("/cars", async (req, res) => {
   
-    const newCar = await Car.create(req.body);
+   let createdCar = await Car.create(req.body);
     res.redirect("/");
     let findCars = await Car.findById()
     let updateCar= await Car.findByIdAndUpdate()
