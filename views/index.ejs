@@ -1,0 +1,39 @@
+<%- include('./partials/nav') %>
+
+<div class="form-container">
+    <h1>All Cars</h1>
+
+    
+        <div class="car-table">
+            <table>
+                <thead>
+                    <tr>
+                        <th>#</th>
+                        <th>Name</th>
+                        <th>Description</th>
+                        <th>Color</th>
+                        <th>Actions</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <% allCars.forEach(function(item, index) { %>
+                        <tr>
+                            <td><%= index + 1 %></td>
+                            <td><%= item.name %></td>
+                            <td><%= item.description %></td>
+                            <td><%= item.color %></td>
+                            <td>
+                                <a href="/cars/<%= item.id %>" class="btn secondary">View</a>
+                                <a href="/cars/<%= item.id %>/edit" class="btn">Edit</a>
+                                <a href="/cars/<%= item.id %>?_method=DELETE" class="btn danger">Delete</a>
+                            </td>
+                        </tr>
+                    <% }) %>
+                </tbody>
+            </table>
+        </div>
+  
+</div>
+
+</body>
+</html>

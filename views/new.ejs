@@ -1,20 +1,26 @@
 <%- include('./partials/nav') %>
+
+<div class="form-container">
     <h1>Create a New Car</h1>
     <form action="/cars" method="POST">
-        <label for="name">Name:</label>
-        <input type="text" id="name" name="name" required>
-        <br>
-        
+        <div class="form-group">
+            <label for="name">Name:</label>
+            <input type="text" id="name" name="name" required>
+        </div>
+
+        <div class="form-group">
             <label for="description">Description:</label>
             <input type="text" id="description" name="description">
-        
-        <br>
-        
+        </div>
+
+        <div class="form-group">
             <label for="color">Color:</label>
             <input type="text" id="color" name="color">
-        
+        </div>
         <br>
-        <button type="submit">Add Car</button>
+        <button type="submit" class="btn">Add Car</button>
     </form>
+    </div>
+
 </body>
 </html>
